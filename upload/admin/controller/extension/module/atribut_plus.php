@@ -65,8 +65,7 @@ class ControllerExtensionModuleAtributplus extends Controller {
 		return !$this->error;
 	}
     public function install() {
-        $this->load->model('setting/setting');
-        
-        $this->model_setting_setting->editSetting('module_pp_button', $settings);
+        $this->load->model('catalog/attribute');
+        $this->model_catalog_attribute->addColun();
     }
 }

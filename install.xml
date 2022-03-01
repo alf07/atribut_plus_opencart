@@ -6,13 +6,15 @@
   <author>Литвиненко Роман</author>
   <link>https://freelance.ru/alf88</link>
 
-  <file path="catalog/controller/common/home.php">
+  <file path="admin/model/catalog/attribute.php">
     <operation>
       <search><![CDATA[
-         $data['column_left'] = $this->load->controller('common/column_left');
+         public function getTotalAttributesByAttributeGroupId($attribute_group_id) {
       ]]></search>
-      <add position="replace"><![CDATA[
-         test123
+      <add position="After" offset="4"><![CDATA[
+         	public function addColun(){
+		        $query =  $this->db->query("ALTER TABLE ". DB_PREFIX ."attribute_description ADD img VARCHAR(255) NOT NULL AFTER name, ADD desk TEXT NOT NULL AFTER img");
+	        }
       ]]></add>
     </operation>
   </file>
