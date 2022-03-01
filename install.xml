@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+  <modification>
+  <name>Атрибуты плюс</name>
+  <code>atribut_plus</code>
+  <version>0.01</version>
+  <author>Литвиненко Роман</author>
+  <link>https://freelance.ru/alf88</link>
+
+  <file path="catalog/controller/common/home.php">
+    <operation>
+      <search><![CDATA[
+         $data['column_left'] = $this->load->controller('common/column_left');
+      ]]></search>
+      <add position="replace"><![CDATA[
+         test123
+      ]]></add>
+    </operation>
+  </file>
+
+</modification>
