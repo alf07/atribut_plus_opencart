@@ -89,5 +89,15 @@
       ]]></add>
     </operation>
   </file>
+  <file path="catalog/view/theme/*/template/product/product.twig">
+    <operation>
+      <search><![CDATA[
+        <td>{{ attribute.name }}</td>
+      ]]></search>
+      <add position="After"><![CDATA[
+        <td>{{ attribute.name }} <span title="{{ attribute.desk }}"><i class="fa fa-info-circle" aria-hidden="true"></i></span></td>
+      ]]></add>
+    </operation>
+  </file>
 
 </modification>
