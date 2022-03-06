@@ -34,14 +34,14 @@
       ]]></add>
     </operation>
   </file>
-  <file path="admin/controller/catalog/attribute.php">
+  <file path="catalog/model/catalog/product.php">
     <operation>
       <search><![CDATA[
-        // добавить в контролер
-       
+        'name'         => $product_attribute['name'],
       ]]></search>
       <add position="After"><![CDATA[
-        
+        'name'         => $product_attribute['name'],
+        'desk'         => $product_attribute['desk'],
       ]]></add>
     </operation>
   </file>
@@ -89,13 +89,23 @@
       ]]></add>
     </operation>
   </file>
+  <file path="catalog/view/theme/*/template/common/header.twig">
+    <operation>
+      <search><![CDATA[
+        </head>
+      ]]></search>
+      <add position="After"><![CDATA[
+        <link href="catalog/view/theme/default/stylesheet/style-desk.css" rel="stylesheet" media="screen">
+      ]]></add>
+    </operation>
+  </file>
   <file path="catalog/view/theme/*/template/product/product.twig">
     <operation>
       <search><![CDATA[
         <td>{{ attribute.name }}</td>
       ]]></search>
       <add position="After"><![CDATA[
-        <td>{{ attribute.name }} <span title="{{ attribute.desk }}"><i class="fa fa-info-circle" aria-hidden="true"></i></span></td>
+        <td>{{ attribute.name }} <span class="desk" data-desk="{{ attribute.desk }}"><i class="fa fa-info-circle" aria-hidden="true"></i></span></td>
       ]]></add>
     </operation>
   </file>

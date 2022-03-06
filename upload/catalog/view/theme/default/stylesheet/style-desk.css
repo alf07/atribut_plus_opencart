@@ -1,0 +1,22 @@
+.desk{
+    float: right;
+    display: inline-block;
+    position: relative;
+}
+.desk:hover::after {
+    width: 300px;
+    content: attr(data-desk);
+    position: absolute; 
+    left: 20%; top: 30%;
+    z-index: 1;
+    background: rgba(247, 247, 247, 0.9); 
+    font-size: 14px; 
+    padding: 5px 10px;
+    border: 1px solid #229ac8;
+    color: #000;
+}
+.desk .fa-info-circle{
+    color: #229ac8;
+    font-size: 15px;
+    cursor: pointer;
+}
